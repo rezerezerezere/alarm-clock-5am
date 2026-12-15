@@ -4,4 +4,10 @@
 
 # The 5 A.M. Text
 
-The one-line text your alarm clock sends you at 5 A.M. Run `python3 main.py`.
+The one-line text your alarm clock sends you at 5 A.M. It is honest
+about not wanting to be awake either, then points out which of you
+actually has a job to get to, and it is not the one with buttons.
+
+The line lives in `line.txt`. Run `python3 main.py` to check it fits
+the rules (one line, at most 200 characters, ending with a period)
+and copy it to the output directory.
